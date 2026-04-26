@@ -55,3 +55,12 @@ VALUES
 ('Phạm Thị D', 'thid@gmail.com', '0900000004'),
 ('Hoàng Văn E', 'vane@gmail.com', '0900000005');
 
+--Test nhập trùng email
+INSERT INTO customers (full_name, email, phone) 
+VALUES
+('Nguyễn Văn F', 'vana@gmail.com', '0900000099');
+
+-- Lỗi sẽ xảy ra:
+-- Cột email được khai báo UNIQUE nên mỗi giá trị phải là duy nhất
+-- Email 'vana@gmail.com' đã tồn tại trong bảng customers
+-- Khi insert trùng, MySQL sẽ báo lỗi: Duplicate entry 'vana@gmail.com' for key 'customers.email'
