@@ -30,7 +30,7 @@ CREATE TABLE customers (
     registration_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-INSERT INTO authors (full_name, birth_year, nationally)
+INSERT INTO authors (full_name, birth_year, nationality)
 VALUES
 ('Nguyễn Nhật Ánh', 1955, 'Việt Nam'),
 ('Agatha Christie', 1890, 'Anh'),
